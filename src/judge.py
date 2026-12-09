@@ -76,13 +76,13 @@ def run_judge(items, run_name, prompt_file, model, batch_size=10, workers=4, rep
     def one(bi):
         path = raw_dir / f"batch_{bi:02d}.json"
         if path.exists():
-            return json.loads(path.read_text(encoding="utf-8"))
+            return json.loads(path.read_text(encoding="utf-8", newline="\n"))
         if replay:
             raise FileNotFoundError(f"{path} missing; replay needs saved results")
         out = call_claude(prompt_path, render_batch(batches[bi]), model)
         out["ids"] = [it["id"] for it in batches[bi]]
         out["prompt_file"] = prompt_file
-        path.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
+        path.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
         return out
 
     with ThreadPoolExecutor(max_workers=1 if replay else workers) as ex:

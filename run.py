@@ -50,14 +50,14 @@ def main(replay=False):
         run = {"run": name, "what": what, "items": which, "usage": usage,
                "agreement": agreement, "disagreements": disagreements}
         (ROOT / "results" / "runs" / f"{name}.json").write_text(
-            json.dumps(run, indent=1, ensure_ascii=False), encoding="utf-8")
+            json.dumps(run, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
         summaries[name] = run
 
     base_path = ROOT / "results" / "baseline.json"
     if not base_path.exists():
         base_path.write_text(json.dumps({"run": BASELINE, "agreement": summaries[BASELINE]["agreement"]},
-                                        indent=1), encoding="utf-8")
-    baseline = json.loads(base_path.read_text(encoding="utf-8"))
+                                        indent=1), encoding="utf-8", newline="\n")
+    baseline = json.loads(base_path.read_text(encoding="utf-8", newline="\n"))
     gate_results = {n: gate.check(s["agreement"], baseline["agreement"]) for n, s in summaries.items()}
 
     out = outcome.outcome_table(dialogues)
@@ -75,7 +75,7 @@ def write_summary(summaries, gate_results, out, n_items):
     (ROOT / "results" / "summary.json").write_text(json.dumps(
         {"runs": {n: {"what": s["what"], "agreement": {k: v for k, v in s["agreement"].items() if k != "confusion"},
                       "usage": s["usage"], "gate": gate_results[n]} for n, s in summaries.items()},
-         "outcome": out}, indent=1), encoding="utf-8")
+         "outcome": out}, indent=1), encoding="utf-8", newline="\n")
     L = ["# Scorecard", "", f"Reference set: {n_items} tutor turns from the MathDial test split, "
          "25 per move, at most one turn per dialogue (seed 7). Written by `python run.py`. "
          "Intervals are 95% bootstrap intervals over the 100 items.", "",
@@ -107,7 +107,7 @@ def write_summary(summaries, gate_results, out, n_items):
           "|---|---|---|---|---|"]
     for r in out["table"]:
         L.append(f"| {r['bucket']} | {r['n']} | {r['solved_alone_pct']}% | {r['answer_revealed_pct']}% | {r['not_solved_pct']}% |")
-    (ROOT / "results" / "scorecard.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (ROOT / "results" / "scorecard.md").write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
