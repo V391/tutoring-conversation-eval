@@ -16,31 +16,25 @@ each of their own turns. Nothing here uses Nerdy's data or systems.
 
 ```mermaid
 flowchart TD
-    subgraph BUILT["How it is built"]
-        D["599 public tutoring dialogues<br/>each tutor turn labelled by the tutor who wrote it"]
-        D --> R["Reference set: 100 tutor turns<br/>25 per move, one per dialogue"]
-        R --> J1["Claude judge, full rubric<br/>Haiku: the baseline"]
-        R --> J2["Prompt change:<br/>rubric cut to one line per move"]
-        R --> J3["Model change:<br/>same rubric on Sonnet"]
-        R --> N["Same turns rewritten as speech-to-text:<br/>no punctuation, numbers as words,<br/>fillers, some speakers swapped"]
-        N --> J4["Baseline judge on noisy turns"]
-        J1 & J2 & J3 & J4 --> A["Agreement with tutors' labels<br/>kappa with 95% intervals, per move"]
-        A --> G["Regression gate<br/>fails a prompt or model change<br/>if agreement drops"]
-        D --> O["Outcome check on all 595 dialogues:<br/>share of 'telling' turns vs<br/>did the student solve it alone"]
-    end
-    subgraph FOUND["What it found"]
-        F1["Baseline agrees with tutors at kappa 0.45 on 4 moves,<br/>0.61 once focus and probing are merged"]
-        F2["Most misses are one boundary: 16 of 25 turns tutors called<br/>'probing' ask for one specific number, which the rubric calls 'focus'"]
-        F3["Gate caught the shorter prompt: kappa 0.45 to 0.31, FAIL"]
-        F4["Sonnet: 15x the cost, same 3-way agreement (0.62 vs 0.61)"]
-        F5["Speech-to-text style input did not lower agreement (0.49)"]
-        F6["Dialogues with no telling: 95% solved alone;<br/>with some telling: 45 to 64%. Correlation, not cause"]
-    end
-    G --> F3
-    A --> F1 --> F2
-    A --> F4
-    A --> F5
-    O --> F6
+    D["599 public tutoring dialogues<br/>every tutor turn labelled by the tutor who wrote it"]
+    D --> R["100 tutor turns, 25 per move<br/>scored by a Claude judge"]
+    D --> O["All 595 dialogues:<br/>share of telling turns vs<br/>did the student solve it alone"]
+
+    R --> J1["Baseline<br/>full rubric, Haiku"]
+    R --> J2["Prompt change<br/>rubric cut to 1 line per move"]
+    R --> J3["Model change<br/>same rubric, Sonnet"]
+    R --> J4["Input change<br/>turns as speech-to-text"]
+
+    J1 --> F1["kappa 0.45 on 4 moves<br/>0.61 on guide / tell / small talk<br/>misses: 16 of 25 'probing' turns<br/>ask for one number = 'focus'"]
+    J2 --> F2["kappa 0.31<br/>gate: FAIL<br/>small talk read as probing"]
+    J3 --> F3["kappa 0.52, 3-way 0.62<br/>15x the cost<br/>gate: PASS"]
+    J4 --> F4["kappa 0.49<br/>no loss from noise<br/>gate: PASS"]
+    O --> F5["no telling: 95% solved alone<br/>some telling: 45 to 64%<br/>correlation, not cause"]
+
+    classDef found fill:#FAEEDA,stroke:#BA7517,color:#412402
+    classDef fail fill:#FCEBEB,stroke:#A32D2D,color:#501313
+    class F1,F3,F4,F5 found
+    class F2 fail
 ```
 
 ## What it found
