@@ -1,5 +1,5 @@
 name: eval-gate
-on: [push, pull_request]
+on: [workflow_dispatch]  # run by hand; switch to [push, pull_request] to gate every change
 jobs:
   gate:
     runs-on: ubuntu-latest

@@ -25,7 +25,7 @@ flowchart TD
         R --> N["Same turns rewritten as speech-to-text:<br/>no punctuation, numbers as words,<br/>fillers, some speakers swapped"]
         N --> J4["Baseline judge on noisy turns"]
         J1 & J2 & J3 & J4 --> A["Agreement with tutors' labels<br/>kappa with 95% intervals, per move"]
-        A --> G["Regression gate in CI<br/>fails if agreement drops"]
+        A --> G["Regression gate<br/>fails a prompt or model change<br/>if agreement drops"]
         D --> O["Outcome check on all 595 dialogues:<br/>share of 'telling' turns vs<br/>did the student solve it alone"]
     end
     subgraph FOUND["What it found"]
@@ -107,9 +107,9 @@ python -m src.gate v1_haiku    # exit 0 = pass, 1 = agreement dropped
 `python run.py` without `--replay` calls Claude for any batch that has no saved reply, through the
 [Claude Code CLI](https://docs.claude.com/en/docs/claude-code) (`claude -p`), so it runs on a Claude Code
 login with no API key in the repo. To test a new prompt or model: add a line to `RUNS` in `run.py`, run
-`python run.py`, then `python -m src.gate <new run>`. CI (`.github/workflows/eval-gate.yml`) runs the tests,
-re-scores the saved replies and gates the shipped judge on every push; it cannot call the model, because it
-holds no key.
+`python run.py`, then `python -m src.gate <new run>`. The CI workflow (`.github/workflows/eval-gate.yml`) runs the tests, re-scores the saved
+replies and gates the shipped judge, with no model calls and no key. It is set to run by hand; switching its
+trigger to `push` makes it gate every change. The results here come from running those same commands locally.
 
 ## What is assumed, and what was cut
 
