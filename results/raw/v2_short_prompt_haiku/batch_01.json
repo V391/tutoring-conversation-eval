@@ -1,0 +1,55 @@
+{
+ "result": "[{\"id\": \"t011\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"look at all the information it gives us in the question\"},\n{\"id\": \"t012\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"we know that Paris studies for a total of 15 hours on weekdays and at weekends she studies for 9 hours\"},\n{\"id\": \"t013\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"How many days did he stay in the cabin?\"},\n{\"id\": \"t014\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"So the net profit is $20\"},\n{\"id\": \"t015\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"Remember there are now twice as many builders.\"},\n{\"id\": \"t016\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"Correct, well done\"},\n{\"id\": \"t017\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"read back through the problem can you see how many steps were left at the end of the day\"},\n{\"id\": \"t018\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"But why did you add $ 1000 with $ 4000 and the end?\"},\n{\"id\": \"t019\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"So they get paid for a full hour, even if they only work for a quarter of it?\"},\n{\"id\": \"t020\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"There are 50 students in the class.\"}]",
+ "cost_usd": 0.0022648,
+ "duration_ms": 10863,
+ "wall_s": 12.23,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 7268,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1622,
+  "output_tokens_details": {
+   "thinking_tokens": 1116
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7268,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1622,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 7268,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 7268
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t011",
+  "t012",
+  "t013",
+  "t014",
+  "t015",
+  "t016",
+  "t017",
+  "t018",
+  "t019",
+  "t020"
+ ],
+ "prompt_file": "prompts/judge_v2_short.txt"
+}

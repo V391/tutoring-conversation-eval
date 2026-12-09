@@ -1,0 +1,55 @@
+{
+ "result": "[{\"id\": \"t011\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"we need to look at all the information it gives us in question\"}, {\"id\": \"t012\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"so how many hours you know does she study in you know total over those fifteen weeks\"}, {\"id\": \"t013\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"how you know many days did he stay in the cabin\"}, {\"id\": \"t014\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"so the net profit is dollars twenty\"}, {\"id\": \"t015\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"remember there uh are now twice as many builders\"}, {\"id\": \"t016\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"correct well done\"}, {\"id\": \"t017\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"if you read back through the problem can like you see how many steps were left at the end of the day\"}, {\"id\": \"t018\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"okay but why did you add dollars one thousand with you know dollars four thousand and the end\"}, {\"id\": \"t019\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"so they get paid for a full hour even if they only work um for a quarter of like it\"}, {\"id\": \"t020\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"there are fifty students in the class\"}]",
+ "cost_usd": 0.00222562,
+ "duration_ms": 11195,
+ "wall_s": 12.53,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 7160,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 1573,
+  "output_tokens_details": {
+   "thinking_tokens": 1066
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7160,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1573,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 7160,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 7160
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t011",
+  "t012",
+  "t013",
+  "t014",
+  "t015",
+  "t016",
+  "t017",
+  "t018",
+  "t019",
+  "t020"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

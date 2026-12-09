@@ -1,0 +1,55 @@
+{
+ "result": "```json\n[\n  {\"id\": \"t081\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"can you tell me how you got your answer?\"},\n  {\"id\": \"t082\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"Try again\"},\n  {\"id\": \"t083\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"can you tell me where you got 40 from?\"},\n  {\"id\": \"t084\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"check that the figure you have for johns wife is correct\"},\n  {\"id\": \"t085\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"Don't forget to include the weekend crates.\"},\n  {\"id\": \"t086\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"Look at these parts of your response I have identified. Can you see where you have gone wrong?\"},\n  {\"id\": \"t087\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"you need to find out the number of steps that was left to take after completing the jog\"},\n  {\"id\": \"t088\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"And if he gave away 39, and then had 6 left, how many did he start with?\"},\n  {\"id\": \"t089\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"Yes this is correct\"},\n  {\"id\": \"t090\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"but the revenue was higher on Thursday\"}\n]\n```",
+ "cost_usd": 0.00207582,
+ "duration_ms": 11171,
+ "wall_s": 12.35,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 5991,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 1741,
+  "output_tokens_details": {
+   "thinking_tokens": 1233
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5991,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1741,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 5991,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5991
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t081",
+  "t082",
+  "t083",
+  "t084",
+  "t085",
+  "t086",
+  "t087",
+  "t088",
+  "t089",
+  "t090"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

@@ -1,0 +1,55 @@
+{
+ "result": "```json\n[\n  {\"id\": \"t091\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"are you able to figure out how many there are altogether?\"},\n  {\"id\": \"t092\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"No, 18 + 21 = 39\"},\n  {\"id\": \"t093\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"12-6=6 then he gets 10 more, so 6+10=16\"},\n  {\"id\": \"t094\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"her total score needs to be 93 average * 5 (tests) = 465\"},\n  {\"id\": \"t095\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"consider how many times we will have rolled the dice, which is 11. Does a next step occur to you?\"},\n  {\"id\": \"t096\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"Socks are always in pairs, so 90\"},\n  {\"id\": \"t097\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"Let's start with how many pets Taylor has?\"},\n  {\"id\": \"t098\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"He has already spent a day reading 15 pages.\"},\n  {\"id\": \"t099\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"if we multiply 10 years by 5%, we get 50%. So after 20 years she will be getting 50%\"},\n  {\"id\": \"t100\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"can you explain why you have added 5+1=6 to get 6 free haircuts?\"}\n]\n```",
+ "cost_usd": 0.0026922200000000004,
+ "duration_ms": 12398,
+ "wall_s": 13.52,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 8958,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 1787,
+  "output_tokens_details": {
+   "thinking_tokens": 1224
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8958,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1787,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 8958,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 8958
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t091",
+  "t092",
+  "t093",
+  "t094",
+  "t095",
+  "t096",
+  "t097",
+  "t098",
+  "t099",
+  "t100"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

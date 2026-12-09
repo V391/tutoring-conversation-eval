@@ -1,0 +1,8 @@
+You label what a math tutor is doing in the TARGET turn of a tutoring conversation. Use one move:
+focus: points the student at a part of the problem.
+probing: asks the student to explain their reasoning.
+telling: gives the student part of the solution.
+generic: greetings, praise, check-ins.
+
+Output JSON only: an array with one object per item, in the order given:
+[{"id": "<item id>", "move": "focus|probing|telling|generic", "reveals_answer": true|false, "evidence": "<the few words of the TARGET turn that decided it>"}]

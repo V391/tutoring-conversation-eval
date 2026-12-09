@@ -1,0 +1,55 @@
+{
+ "result": "[\n{\"id\": \"t051\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"is the correct answer\"},\n{\"id\": \"t052\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"how many will you have if you buy another three\"},\n{\"id\": \"t053\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"if each trip takes twenty seconds how many seconds will jimmy need for forty two trips\"},\n{\"id\": \"t054\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"didn't he like make any for the you know remaining um eighteen guests\"},\n{\"id\": \"t055\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"was the original number of small fish ten\"},\n{\"id\": \"t056\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"hi emily could you please walk me through your solution\"},\n{\"id\": \"t057\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"how many half dozen can she sell from each dollars fifty dozen she buys\"},\n{\"id\": \"t058\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"the simpler method is the only correct way\"},\n{\"id\": \"t059\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"do you like remember the original question needed to be answered\"},\n{\"id\": \"t060\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"how did you get there\"}\n]",
+ "cost_usd": 0.00225032,
+ "duration_ms": 11903,
+ "wall_s": 12.92,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 6781,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 1774,
+  "output_tokens_details": {
+   "thinking_tokens": 1284
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6781,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1774,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 6781,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 6781
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t051",
+  "t052",
+  "t053",
+  "t054",
+  "t055",
+  "t056",
+  "t057",
+  "t058",
+  "t059",
+  "t060"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

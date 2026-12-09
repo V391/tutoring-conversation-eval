@@ -1,0 +1,55 @@
+{
+ "result": "```json\n[\n  {\"id\": \"t061\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"okay so subtracting number of blue shoe from all shoes gives you seven hundred ten pairs\"},\n  {\"id\": \"t062\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"but i am the teacher and i am telling you it dollars one hundred four\"},\n  {\"id\": \"t063\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"the price of the cheaper pair after the discount was dollars forty divided by two equals dollars twenty\"},\n  {\"id\": \"t064\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"hi um could um you please walk me through your solution\"},\n  {\"id\": \"t065\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"if like henry had taken um fourteen books from the you know free to um a you know good home box instead of twelve how many books you know would he have\"},\n  {\"id\": \"t066\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"super well done\"},\n  {\"id\": \"t067\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"but you didn't need to add the three customers\"},\n  {\"id\": \"t068\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"so jan must have more money than beth\"},\n  {\"id\": \"t069\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"three times sixty equals one hundred eighty minutes\"},\n  {\"id\": \"t070\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"how many grams of toothpaste does um the family use each day\"}\n]\n```",
+ "cost_usd": 0.00263692,
+ "duration_ms": 11568,
+ "wall_s": 13.31,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 8789,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 1744,
+  "output_tokens_details": {
+   "thinking_tokens": 1185
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8789,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1744,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 8789,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 8789
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t061",
+  "t062",
+  "t063",
+  "t064",
+  "t065",
+  "t066",
+  "t067",
+  "t068",
+  "t069",
+  "t070"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

@@ -1,0 +1,359 @@
+{
+ "run": "v1_haiku_asr_noise",
+ "what": "input change: same turns as speech-to-text output",
+ "items": "noisy",
+ "usage": {
+  "cost_usd": 0.02407,
+  "calls": 10,
+  "wall_s": 133.4,
+  "model": "claude-haiku-5-5",
+  "prompt_file": "prompts/judge_v1.txt",
+  "cost_per_1000_turns_usd": 0.241
+ },
+ "agreement": {
+  "n": 100,
+  "accuracy": 0.62,
+  "kappa": 0.493,
+  "kappa_ci95": [
+   0.368,
+   0.613
+  ],
+  "collapsed_3way": {
+   "accuracy": 0.76,
+   "kappa": 0.631,
+   "kappa_ci95": [
+    0.496,
+    0.756
+   ]
+  },
+  "invalid": 0,
+  "per_class": {
+   "focus": {
+    "kappa": 0.439,
+    "precision": 0.531,
+    "recall": 0.68,
+    "human_n": 25,
+    "judge_n": 32
+   },
+   "probing": {
+    "kappa": 0.138,
+    "precision": 0.5,
+    "recall": 0.16,
+    "human_n": 25,
+    "judge_n": 8
+   },
+   "telling": {
+    "kappa": 0.632,
+    "precision": 0.622,
+    "recall": 0.92,
+    "human_n": 25,
+    "judge_n": 37
+   },
+   "generic": {
+    "kappa": 0.671,
+    "precision": 0.783,
+    "recall": 0.72,
+    "human_n": 25,
+    "judge_n": 23
+   }
+  },
+  "confusion": {
+   "focus": {
+    "focus": 17,
+    "probing": 0,
+    "telling": 7,
+    "generic": 1,
+    "invalid": 0
+   },
+   "probing": {
+    "focus": 14,
+    "probing": 4,
+    "telling": 5,
+    "generic": 2,
+    "invalid": 0
+   },
+   "telling": {
+    "focus": 0,
+    "probing": 0,
+    "telling": 23,
+    "generic": 2,
+    "invalid": 0
+   },
+   "generic": {
+    "focus": 1,
+    "probing": 4,
+    "telling": 2,
+    "generic": 18,
+    "invalid": 0
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "id": "t001",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "we just want to uh find the percentage like those that might explode",
+   "target": "we just want to uh find the percentage like those that might explode for you know now"
+  },
+  {
+   "id": "t002",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "great thirty butter cookies how many biscuits did she bake in a day",
+   "target": "great thirty butter cookies how many biscuits did she bake in a day"
+  },
+  {
+   "id": "t007",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "how much is two pounds you know of taffy",
+   "target": "hi there emily your answer to this question was not correct read the offer again carefully taffy was on um sale for buy one point at dollars three uh get one pound one divided by two off um so how like much is two pounds you know of taffy"
+  },
+  {
+   "id": "t009",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "is there an easy way uh to find out how many people wearing vertical stripes are left",
+   "target": "ok so thirty three people are wearing stripes and twenty eight of them are wearing horizontal stripes is there an easy way uh to find out how many people wearing vertical stripes are left"
+  },
+  {
+   "id": "t011",
+   "human": "generic",
+   "judge": "focus",
+   "evidence": "we need to look at all the information it gives us in question",
+   "target": "can you see how like we need to look at all the information it gives us in question to ork out the answer correctly"
+  },
+  {
+   "id": "t012",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "so how many hours you know does she study in you know total over those fifteen weeks",
+   "target": "brilliant so we um know you know that paris studies for a total of fifteen hours on like weekdays and at weekends uh she studies for nine hours this is um over fifteen weeks so how many hours you know does she study in you know total over those fifteen weeks"
+  },
+  {
+   "id": "t015",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "remember there uh are now twice as many builders",
+   "target": "lets reign it uh in a wee bit here from the top if it takes eight days for three builders to build one house how uh much faster can six builders you know do it remember there uh are now twice as many builders"
+  },
+  {
+   "id": "t018",
+   "human": "generic",
+   "judge": "probing",
+   "evidence": "okay but why did you add dollars one thousand with you know dollars four thousand and the end",
+   "target": "okay but why did you add dollars one thousand with you know dollars four thousand and the end"
+  },
+  {
+   "id": "t019",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "so they get paid for a full hour even if they only work um for a quarter of like it",
+   "target": "so they get paid for a full hour even if they only work um for a quarter of like it"
+  },
+  {
+   "id": "t021",
+   "human": "probing",
+   "judge": "generic",
+   "evidence": "well done",
+   "target": "well done"
+  },
+  {
+   "id": "t022",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "how many birthday presents did he get",
+   "target": "ok if you know david found sixty christmas presents like and that was two you know times the number the birthday presents how many birthday presents did he get"
+  },
+  {
+   "id": "t023",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "so what does this mean",
+   "target": "that's right so what does this mean"
+  },
+  {
+   "id": "t024",
+   "human": "generic",
+   "judge": "telling",
+   "evidence": "it's probably um best to give your answer in minutes",
+   "target": "that's great well done you know your answer was technically correct but it's probably um best to give your answer in minutes even though question didn't specify that"
+  },
+  {
+   "id": "t025",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "each pie creates like three pieces uh to make a whole there are um twelve whole pies",
+   "target": "right back to the cost of making pie remember each pie creates like three pieces uh to make a whole there are um twelve whole pies"
+  },
+  {
+   "id": "t033",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "so if you know he sold thirty five and had eighteen left how many did he start the day with",
+   "target": "so if you know he sold thirty five and had eighteen left how many did he start the day with"
+  },
+  {
+   "id": "t035",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "how much did kenny make altogether when selling the cards",
+   "target": "ok good you've made a uh great you know start you've got a little confused um though so let's um try this another uh way how much did kenny make altogether when selling the cards"
+  },
+  {
+   "id": "t036",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "that's not quite right she did have twelve before the green house but the uh question states that um she sold one divided by three",
+   "target": "that's not quite right she did have twelve before the green house but the uh question states that um she sold one divided by three at the green house um so in thirds what is uh the twelve equivalent to"
+  },
+  {
+   "id": "t041",
+   "human": "generic",
+   "judge": "probing",
+   "evidence": "if i said after ten rounds he has ninety marbles then how many games would he have lost",
+   "target": "i see what you are saying you know the question isn't very clear if i said after ten rounds he has ninety marbles then how many games would he have lost"
+  },
+  {
+   "id": "t042",
+   "human": "telling",
+   "judge": "generic",
+   "evidence": "yes that's right",
+   "target": "yes that's right"
+  },
+  {
+   "id": "t049",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "the interest amount is fixed which uh is um dollars three like thousand six hundred fifty zero point one equals dollars you know three hundred sixty five",
+   "target": "the interest amount is fixed which uh is um dollars three like thousand six hundred fifty zero point one equals dollars you know three hundred sixty five"
+  },
+  {
+   "id": "t051",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "is the correct answer",
+   "target": "is the correct answer"
+  },
+  {
+   "id": "t052",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "how many will you have if you buy another three",
+   "target": "uh you have one bag after giving two away you have one left how many will you have if you buy another three"
+  },
+  {
+   "id": "t055",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "was the original number of small fish ten",
+   "target": "you say like that the ten fish is the total number of fish after six of the original fish were eaten but was the original number of small fish ten"
+  },
+  {
+   "id": "t059",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "do you like remember the original question needed to be answered",
+   "target": "uh but do you like remember the original question needed to be answered"
+  },
+  {
+   "id": "t060",
+   "human": "generic",
+   "judge": "probing",
+   "evidence": "how did you get there",
+   "target": "how did you get there"
+  },
+  {
+   "id": "t061",
+   "human": "focus",
+   "judge": "generic",
+   "evidence": "okay so subtracting number of blue shoe from all shoes gives you seven hundred ten pairs",
+   "target": "okay so subtracting number of blue shoe from all shoes gives you seven hundred ten pairs"
+  },
+  {
+   "id": "t066",
+   "human": "probing",
+   "judge": "generic",
+   "evidence": "super well done",
+   "target": "super well done"
+  },
+  {
+   "id": "t068",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "so jan must have more money than beth",
+   "target": "the question states if jan had dollars ten less he you know would have you know the same money as beth has so jan must have more money than beth"
+  },
+  {
+   "id": "t069",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "three times sixty equals one hundred eighty minutes",
+   "target": "three times sixty equals one hundred eighty minutes carefully perform the um addition once again please"
+  },
+  {
+   "id": "t074",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "how much did he have before he spent dollars eight on snacks",
+   "target": "how much did he have before he spent dollars eight on snacks"
+  },
+  {
+   "id": "t075",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "what operation should we used to calculate the total of small uh hills",
+   "target": "yes you've made you know a little uh mistake your method is correct up to the three rd step you know that he sleds down three small his two times so what operation should we used to calculate the total of small uh hills"
+  },
+  {
+   "id": "t076",
+   "human": "generic",
+   "judge": "telling",
+   "evidence": "we are doing four times dollars two thousand five hundred twenty",
+   "target": "you need to take more care with your calculations we are not doing four times dollars two thousand five hundred we are doing four times dollars two thousand five hundred twenty"
+  },
+  {
+   "id": "t082",
+   "human": "telling",
+   "judge": "generic",
+   "evidence": "try again",
+   "target": "try again"
+  },
+  {
+   "id": "t083",
+   "human": "generic",
+   "judge": "probing",
+   "evidence": "can you tell me where you got forty from",
+   "target": "hi cody can you tell me where you got forty from when you said um fifteen plus forty equals fifty five"
+  },
+  {
+   "id": "t087",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "you need to like find out number of steps that uh was left to take like after completing the jog",
+   "target": "rishi you see after his school and walk with you know his friend he had completed six thousand steps as calculated by you and you have correctly calculated that four thousand steps were remaining to reach his um goal now um you see the question already states that he also went for a short jog around the block and realized that after he had finished his jog he only had two thousand steps left to take therefore you need to like find out number of steps that uh was left to take like after completing the jog"
+  },
+  {
+   "id": "t091",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "now you have figured out how uh many stickers there are in each um of the folders are you able to figure out how many there are like altogether",
+   "target": "now you have figured out how uh many stickers there are in each um of the folders are you able to figure out how many there are like altogether"
+  },
+  {
+   "id": "t094",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "her uh total score needs to be ninety three average times five tests equals four hundred sixty five",
+   "target": "you don't seem to get the point since brinley wants a score of ninety three her uh total score needs to be ninety three average times five tests equals four hundred sixty five"
+  },
+  {
+   "id": "t099",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "if we multiply ten years by five percent we get fifty percent so after twenty years she will be getting fifty percent of the forty year pension",
+   "target": "no if we multiply ten years by five percent we get fifty percent so after twenty years she will be getting fifty percent of the forty year pension"
+  }
+ ]
+}

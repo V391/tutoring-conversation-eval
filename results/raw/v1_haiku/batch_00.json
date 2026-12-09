@@ -1,0 +1,55 @@
+{
+ "result": "[\n{\"id\": \"t001\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"We just want to find the percentage of those that might explode for now\"},\n{\"id\": \"t002\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"How many biscuits did she bake in a day?\"},\n{\"id\": \"t003\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"No he needs 160 bottles. Number of bottles = Total quarts needed/Quart in 1 bottle = 160/1 = 160 bottles\"},\n{\"id\": \"t004\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"correct\"},\n{\"id\": \"t005\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"Now back to the rest of the question - with this in mind try the math again\"},\n{\"id\": \"t006\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"That is right. Do you understand the question now?\"},\n{\"id\": \"t007\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"Read the offer again carefully... So how much is 2 pounds of taffy?\"},\n{\"id\": \"t008\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"2/5*80=32 people missed the board meeting... The number of board members who attended the meeting was 80-32=48\"},\n{\"id\": \"t009\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"is there an easy way to find out how many people wearing vertical stripes are left?\"},\n{\"id\": \"t010\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"the ingredient costs were already subtracted and don't need to be subtrracted again\"}\n]",
+ "cost_usd": 0.00250762,
+ "duration_ms": 14968,
+ "wall_s": 16.35,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 7205,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 2119,
+  "output_tokens_details": {
+   "thinking_tokens": 1549
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7205,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2119,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 7205,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 7205
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t001",
+  "t002",
+  "t003",
+  "t004",
+  "t005",
+  "t006",
+  "t007",
+  "t008",
+  "t009",
+  "t010"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

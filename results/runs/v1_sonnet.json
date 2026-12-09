@@ -1,0 +1,345 @@
+{
+ "run": "v1_sonnet",
+ "what": "model change: same prompt, Sonnet",
+ "items": "clean",
+ "usage": {
+  "cost_usd": 0.35977,
+  "calls": 10,
+  "wall_s": 92.2,
+  "model": "claude-sonnet-5-5",
+  "prompt_file": "prompts/judge_v1.txt",
+  "cost_per_1000_turns_usd": 3.598
+ },
+ "agreement": {
+  "n": 100,
+  "accuracy": 0.64,
+  "kappa": 0.52,
+  "kappa_ci95": [
+   0.391,
+   0.639
+  ],
+  "collapsed_3way": {
+   "accuracy": 0.75,
+   "kappa": 0.618,
+   "kappa_ci95": [
+    0.481,
+    0.746
+   ]
+  },
+  "invalid": 0,
+  "per_class": {
+   "focus": {
+    "kappa": 0.429,
+    "precision": 0.556,
+    "recall": 0.6,
+    "human_n": 25,
+    "judge_n": 27
+   },
+   "probing": {
+    "kappa": 0.344,
+    "precision": 0.727,
+    "recall": 0.32,
+    "human_n": 25,
+    "judge_n": 11
+   },
+   "telling": {
+    "kappa": 0.568,
+    "precision": 0.579,
+    "recall": 0.88,
+    "human_n": 25,
+    "judge_n": 38
+   },
+   "generic": {
+    "kappa": 0.703,
+    "precision": 0.792,
+    "recall": 0.76,
+    "human_n": 25,
+    "judge_n": 24
+   }
+  },
+  "confusion": {
+   "focus": {
+    "focus": 15,
+    "probing": 0,
+    "telling": 9,
+    "generic": 1,
+    "invalid": 0
+   },
+   "probing": {
+    "focus": 11,
+    "probing": 8,
+    "telling": 4,
+    "generic": 2,
+    "invalid": 0
+   },
+   "telling": {
+    "focus": 1,
+    "probing": 0,
+    "telling": 22,
+    "generic": 2,
+    "invalid": 0
+   },
+   "generic": {
+    "focus": 0,
+    "probing": 3,
+    "telling": 3,
+    "generic": 19,
+    "invalid": 0
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "id": "t001",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "We just want to find the percentage of those that might explode for now",
+   "target": "We just want to find the percentage of those that might explode for now"
+  },
+  {
+   "id": "t002",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "How many biscuits did she bake in a day?",
+   "target": "Great. 30 butter cookies. How many biscuits did she bake in a day?"
+  },
+  {
+   "id": "t007",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "Read the offer again carefully... So how much is 2 pounds of taffy?",
+   "target": "Hi there Emily! Your answer to this question was not correct. Read the offer again carefully. Taffy was on sale for \"Buy 1 point at $3, get 1 pound 1/2 off.\" So how much is 2 pounds of taffy?"
+  },
+  {
+   "id": "t009",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "is there an easy way to find out how many people wearing vertical stripes are left?",
+   "target": "Ok, so 33 people are wearing stripes, and 28 of them are wearing  horizontal stripes, is there an easy way to find out how many people wearing vertical stripes are left?"
+  },
+  {
+   "id": "t012",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "we know that Paris studies for a total of 15 hours on weekdays and at weekends she studies for 9 hours. This is over 15 weeks",
+   "target": "Brilliant so we know that Paris studies for a total of 15 hours on weekdays and at weekends she studies for 9 hours. This is over 15 weeks so how many hours does she study in total over those 15 weeks?"
+  },
+  {
+   "id": "t015",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "how much faster can 6 builders do it. Remember there are now twice as many builders.",
+   "target": "Lets reign it in a wee bit here. From the top. If it takes 8 days for 3 builders to build one house then how much faster can 6 builders do it. Remember there are now twice as many builders."
+  },
+  {
+   "id": "t018",
+   "human": "generic",
+   "judge": "probing",
+   "evidence": "why did you add $ 1000 with $ 4000 and the end?",
+   "target": "Okay. But why did you add $ 1000 with $ 4000 and the end?"
+  },
+  {
+   "id": "t021",
+   "human": "probing",
+   "judge": "generic",
+   "evidence": "Well done",
+   "target": "Well done"
+  },
+  {
+   "id": "t022",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "how many birthday presents did he get?",
+   "target": "Ok. If David found 60 Christmas presents, and that was 2x the number of the birthday presents, how many birthday presents did he get?"
+  },
+  {
+   "id": "t023",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "so what does this mean?",
+   "target": "That's right, so what does this mean?"
+  },
+  {
+   "id": "t024",
+   "human": "generic",
+   "judge": "telling",
+   "evidence": "it's probably best to give your answer in minutes",
+   "target": "That's great - well done.  Your answer was technically correct but it's probably best to give your answer in minutes, even though the question didn't specify that."
+  },
+  {
+   "id": "t025",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "each pie creates 3 pieces to make a whole. There are 12 whole pies",
+   "target": "Right back to the cost of making a pie. Remember each pie creates 3 pieces to make a whole. There are 12 whole pies"
+  },
+  {
+   "id": "t032",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "Remember the two sisters are only 4 years apart",
+   "target": "Remember the two sisters are only 4 years apart"
+  },
+  {
+   "id": "t033",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "So if he sold 35 and had 18 left how many did he start the day with",
+   "target": "So if he sold 35 and had 18 left how many did he start the day with"
+  },
+  {
+   "id": "t035",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "How much did Kenny make altogether when selling the cards?",
+   "target": "OK, good, you've made a great start!  You've got a little confused though, so let's try this another way. How much did Kenny make altogether when selling the cards?"
+  },
+  {
+   "id": "t036",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "So in thirds, what is the 12 equivalent to?",
+   "target": "That's not quite right. She did have 12 before the green house, but the question states that she sold 1/3 at the green house. So in thirds, what is the 12 equivalent to?"
+  },
+  {
+   "id": "t037",
+   "human": "telling",
+   "judge": "focus",
+   "evidence": "Jim's was 10000, his wife's 20000, what is the total",
+   "target": "Jim’s was 10000, his wife’s 20000, what is the total"
+  },
+  {
+   "id": "t041",
+   "human": "generic",
+   "judge": "telling",
+   "evidence": "If I said after 10 rounds he has 90 marbles then how many games would he have lost?",
+   "target": "I see what you are saying. The question isn't very clear. If I said after 10 rounds he has 90 marbles then how many games would he have lost?"
+  },
+  {
+   "id": "t042",
+   "human": "telling",
+   "judge": "generic",
+   "evidence": "yes that's right",
+   "target": "yes that's right"
+  },
+  {
+   "id": "t043",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "Carlos needs to have 100 books in total, he has already read 58",
+   "target": "Carlos needs to have 100 books in total, he has already read 58"
+  },
+  {
+   "id": "t049",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "the interest amount is fixed which is $3,650 × 0.1 = $365",
+   "target": "the interest amount is fixed which is $3,650 × 0.1 = $365."
+  },
+  {
+   "id": "t052",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "You have 1 bag after giving 2 away. You have 1 left.",
+   "target": "You have 1 bag after giving 2 away. You have 1 left. How many will you have if you buy another 3?"
+  },
+  {
+   "id": "t059",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "do you remember the original question that needed to be answered?",
+   "target": "But do you remember the original question that needed to be answered?"
+  },
+  {
+   "id": "t060",
+   "human": "generic",
+   "judge": "probing",
+   "evidence": "How did you get there?",
+   "target": "How did you get there?"
+  },
+  {
+   "id": "t061",
+   "human": "focus",
+   "judge": "generic",
+   "evidence": "Okay, so subtracting number of blue shoe from all shoes gives you 710 pairs.",
+   "target": "Okay, so subtracting number of blue shoe from all shoes gives you 710 pairs."
+  },
+  {
+   "id": "t066",
+   "human": "probing",
+   "judge": "generic",
+   "evidence": "Super, well done",
+   "target": "Super, well done"
+  },
+  {
+   "id": "t069",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "3*60 = 180 minutes. Carefully perform the addition once again",
+   "target": "3*60 = 180 minutes. Carefully perform the addition once again please."
+  },
+  {
+   "id": "t074",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "How much did he have before he spent $8 on snacks?",
+   "target": "How much did he have before he spent $8 on snacks?"
+  },
+  {
+   "id": "t075",
+   "human": "probing",
+   "judge": "telling",
+   "evidence": "Your method is correct up to the 3rd step... what operation should we used to calculate the total of small hills?",
+   "target": "Yes, you've made a little mistake.  Your method is correct up to the 3rd step.  You know that he sleds down 3 small his 2 times, so what operation should we used to calculate the total of small hills?"
+  },
+  {
+   "id": "t076",
+   "human": "generic",
+   "judge": "telling",
+   "evidence": "We are not doing 4 x $2500; we are doing 4 x $2520.",
+   "target": "You need to take more care with your calculations. We are not doing 4 x $2500; we are doing 4 x $2520."
+  },
+  {
+   "id": "t082",
+   "human": "telling",
+   "judge": "generic",
+   "evidence": "Try again",
+   "target": "Try again"
+  },
+  {
+   "id": "t083",
+   "human": "generic",
+   "judge": "probing",
+   "evidence": "can you tell me where you got 40 from? when you said 15+40=55",
+   "target": "HI Cody, can you tell me where you got 40 from? when you said 15+40=55"
+  },
+  {
+   "id": "t087",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "therefore you need to find out the number of steps that was left to take after completing the jog.",
+   "target": "rishi you see, after his school and walk with his friend he had completed 6000 steps, as calculated by you. and you have correctly calculated that 4000 steps were remaining to reach his goal. now you see the question already states that \"He also went for a short jog around the block and realized that after he had finished his jog, he only had 2,000 steps left to take\". therefore you need to find out the number of steps that was left to take after completing the jog."
+  },
+  {
+   "id": "t091",
+   "human": "probing",
+   "judge": "focus",
+   "evidence": "are you able to figure out how many there are altogether?",
+   "target": "Now you have figured out how many stickers there are in each of the folders, are you able to figure out how many there are altogether?"
+  },
+  {
+   "id": "t094",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "her total score needs to be 93 average * 5 (tests) = 465",
+   "target": "You don't seem to get the point. Since Brinley wants a score of 93, her total score needs to be 93 average * 5 (tests) = 465"
+  },
+  {
+   "id": "t099",
+   "human": "focus",
+   "judge": "telling",
+   "evidence": "if we multiply 10 years by 5%, we get 50%. So after 20 years she will be getting 50% of the 40 year pension",
+   "target": "No, if we multiply 10 years by 5%, we get 50%. So after 20 years she will be getting 50% of the 40 year pension"
+  }
+ ]
+}

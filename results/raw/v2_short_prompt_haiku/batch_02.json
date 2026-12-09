@@ -1,0 +1,55 @@
+{
+ "result": "[\n  {\"id\": \"t021\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"Well done\"},\n  {\"id\": \"t022\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"that was 2x the number of the birthday presents, how many birthday presents did he get?\"},\n  {\"id\": \"t023\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"That's right, so what does this mean?\"},\n  {\"id\": \"t024\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"That's great - well done.\"},\n  {\"id\": \"t025\", \"move\": \"telling\", \"reveals_answer\": false, \"evidence\": \"Remember each pie creates 3 pieces to make a whole. There are 12 whole pies\"},\n  {\"id\": \"t026\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"Could you please guide me through the solution\"},\n  {\"id\": \"t027\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"how confident are you on this problem?\"},\n  {\"id\": \"t028\", \"move\": \"generic\", \"reveals_answer\": false, \"evidence\": \"Yes, well done. That's correct.\"},\n  {\"id\": \"t029\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"In 3 years time, Audrey will be how many years older than Heracles?\"},\n  {\"id\": \"t030\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"Does the question tell you that she sold them in the future?\"}\n]",
+ "cost_usd": 0.0021668,
+ "duration_ms": 12867,
+ "wall_s": 14.51,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 6443,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1756,
+  "output_tokens_details": {
+   "thinking_tokens": 1255
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6443,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1756,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 6443,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 6443
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t021",
+  "t022",
+  "t023",
+  "t024",
+  "t025",
+  "t026",
+  "t027",
+  "t028",
+  "t029",
+  "t030"
+ ],
+ "prompt_file": "prompts/judge_v2_short.txt"
+}

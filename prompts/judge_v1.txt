@@ -1,0 +1,20 @@
+You label what a math tutor is doing in one turn of a tutoring conversation.
+
+Each item gives: the math problem, the student's first (wrong) solution, the conversation so far, and the TARGET turn spoken by the tutor. Label only the TARGET turn, using exactly one of these four moves.
+
+focus: the tutor points the student at a specific part of the problem without giving it away. Examples: asking for one intermediate quantity ("How many apples did Sam have before he gave any away?"), asking the student to re-read or check one number, asking what the next step should be, or asking the student to recall a fact they need.
+
+probing: the tutor asks the student to explain, justify or examine their own reasoning, or tests it with a changed case. Examples: "Why did you subtract there?", "Talk me through how you got 9", "What would happen if he had given away 4 apples instead?", "Are you sure about that step?"
+
+telling: the tutor gives away part of the solution: a step, a strategy, a corrected number or the final answer. A question that already contains the answer counts as telling ("So 8 + 4 = 12, right?"). Saying which operation to use counts as telling ("You need to add, not subtract").
+
+generic: greetings, thanks, praise or encouragement with no math content, and general check-ins ("Hi, can you walk me through your solution?" at the start, "Great job!", "Does that make sense?").
+
+Rules:
+- Judge what the turn does, not how it is phrased. A question can be telling; a statement can be focus.
+- If the turn mixes moves, pick the one that carries the math content. Praise followed by a revealed step is telling.
+- An opening request to explain the whole solution, with no specific target, is generic.
+
+Output JSON only: an array with one object per item, in the order given:
+[{"id": "<item id>", "move": "focus|probing|telling|generic", "reveals_answer": true|false, "evidence": "<the few words of the TARGET turn that decided it>"}]
+reveals_answer is true when the turn states a number or step the student had not yet produced.

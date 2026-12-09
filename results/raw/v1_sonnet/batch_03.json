@@ -1,0 +1,55 @@
+{
+ "result": "[{\"id\":\"t031\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"What would be the next step after 5\"},{\"id\":\"t032\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"Remember the two sisters are only 4 years apart\"},{\"id\":\"t033\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"So if he sold 35 and had 18 left how many did he start the day with\"},{\"id\":\"t034\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"70 days is 10 weeks, since 70/7 = 10.\"},{\"id\":\"t035\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"How much did Kenny make altogether when selling the cards?\"},{\"id\":\"t036\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"So in thirds, what is the 12 equivalent to?\"},{\"id\":\"t037\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"Jim's was 10000, his wife's 20000, what is the total\"},{\"id\":\"t038\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"add up the number of books sold in the 1st and 3rd years and add the unsold books?\"},{\"id\":\"t039\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"No, you do not need 150 - it didnt take 15 minutes per each floor.\"},{\"id\":\"t040\",\"move\":\"generic\",\"reveals_answer\":false,\"evidence\":\"could you please walk me through your solution?\"}]",
+ "cost_usd": 0.0360992,
+ "duration_ms": 8885,
+ "wall_s": 10.12,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 7754,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 501,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7754,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 501,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 7754,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 7754
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "ids": [
+  "t031",
+  "t032",
+  "t033",
+  "t034",
+  "t035",
+  "t036",
+  "t037",
+  "t038",
+  "t039",
+  "t040"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

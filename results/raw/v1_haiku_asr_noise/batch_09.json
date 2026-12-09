@@ -1,0 +1,55 @@
+{
+ "result": "[\n{\"id\": \"t091\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"now you have figured out how uh many stickers there are in each um of the folders are you able to figure out how many there are like altogether\"},\n{\"id\": \"t092\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"no eighteen plus twenty one equals thirty nine\"},\n{\"id\": \"t093\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"twelve six equals six then he gets ten more so six plus ten equals sixteen\"},\n{\"id\": \"t094\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"her uh total score needs to be ninety three average times five tests equals four hundred sixty five\"},\n{\"id\": \"t095\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"consider how um many times we will have rolled the dice which eleven does a next like step occur to you\"},\n{\"id\": \"t096\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"socks are always in like pairs so ninety\"},\n{\"id\": \"t097\", \"move\": \"focus\", \"reveals_answer\": false, \"evidence\": \"let's start with how many pets taylor has\"},\n{\"id\": \"t098\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"he you know has already spent a day reading fifteen pages\"},\n{\"id\": \"t099\", \"move\": \"telling\", \"reveals_answer\": true, \"evidence\": \"if we multiply ten years by five percent we get fifty percent so after twenty years she will be getting fifty percent of the forty year pension\"},\n{\"id\": \"t100\", \"move\": \"probing\", \"reveals_answer\": false, \"evidence\": \"can you explain why you know you have added five plus one equals six to get um six free haircuts\"}\n]",
+ "cost_usd": 0.0027632200000000003,
+ "duration_ms": 13287,
+ "wall_s": 14.46,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 9138,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 1857,
+  "output_tokens_details": {
+   "thinking_tokens": 1265
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 9138,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1857,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 9138,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 9138
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-haiku-5-5",
+ "attempts": 1,
+ "ids": [
+  "t091",
+  "t092",
+  "t093",
+  "t094",
+  "t095",
+  "t096",
+  "t097",
+  "t098",
+  "t099",
+  "t100"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

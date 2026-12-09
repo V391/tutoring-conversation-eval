@@ -1,0 +1,280 @@
+{
+ "runs": {
+  "v1_haiku": {
+   "what": "baseline: full rubric, Haiku",
+   "agreement": {
+    "n": 100,
+    "accuracy": 0.59,
+    "kappa": 0.453,
+    "kappa_ci95": [
+     0.328,
+     0.576
+    ],
+    "collapsed_3way": {
+     "accuracy": 0.75,
+     "kappa": 0.611,
+     "kappa_ci95": [
+      0.47,
+      0.743
+     ]
+    },
+    "invalid": 0,
+    "per_class": {
+     "focus": {
+      "kappa": 0.31,
+      "precision": 0.441,
+      "recall": 0.6,
+      "human_n": 25,
+      "judge_n": 34
+     },
+     "probing": {
+      "kappa": 0.186,
+      "precision": 0.556,
+      "recall": 0.2,
+      "human_n": 25,
+      "judge_n": 9
+     },
+     "telling": {
+      "kappa": 0.595,
+      "precision": 0.618,
+      "recall": 0.84,
+      "human_n": 25,
+      "judge_n": 34
+     },
+     "generic": {
+      "kappa": 0.671,
+      "precision": 0.783,
+      "recall": 0.72,
+      "human_n": 25,
+      "judge_n": 23
+     }
+    }
+   },
+   "usage": {
+    "cost_usd": 0.02407,
+    "calls": 10,
+    "wall_s": 135.8,
+    "model": "claude-haiku-5-5",
+    "prompt_file": "prompts/judge_v1.txt",
+    "cost_per_1000_turns_usd": 0.241
+   },
+   "gate": []
+  },
+  "v2_short_prompt_haiku": {
+   "what": "prompt change: rubric cut to one line per move",
+   "agreement": {
+    "n": 100,
+    "accuracy": 0.48,
+    "kappa": 0.307,
+    "kappa_ci95": [
+     0.18,
+     0.435
+    ],
+    "collapsed_3way": {
+     "accuracy": 0.65,
+     "kappa": 0.435,
+     "kappa_ci95": [
+      0.28,
+      0.581
+     ]
+    },
+    "invalid": 0,
+    "per_class": {
+     "focus": {
+      "kappa": 0.295,
+      "precision": 0.421,
+      "recall": 0.64,
+      "human_n": 25,
+      "judge_n": 38
+     },
+     "probing": {
+      "kappa": -0.094,
+      "precision": 0.143,
+      "recall": 0.08,
+      "human_n": 25,
+      "judge_n": 14
+     },
+     "telling": {
+      "kappa": 0.537,
+      "precision": 0.594,
+      "recall": 0.76,
+      "human_n": 25,
+      "judge_n": 32
+     },
+     "generic": {
+      "kappa": 0.424,
+      "precision": 0.688,
+      "recall": 0.44,
+      "human_n": 25,
+      "judge_n": 16
+     }
+    }
+   },
+   "usage": {
+    "cost_usd": 0.02476,
+    "calls": 10,
+    "wall_s": 142.5,
+    "model": "claude-haiku-5-5",
+    "prompt_file": "prompts/judge_v2_short.txt",
+    "cost_per_1000_turns_usd": 0.248
+   },
+   "gate": [
+    "overall kappa 0.307 vs baseline 0.453 (drop 0.146 > 0.05)"
+   ]
+  },
+  "v1_sonnet": {
+   "what": "model change: same prompt, Sonnet",
+   "agreement": {
+    "n": 100,
+    "accuracy": 0.64,
+    "kappa": 0.52,
+    "kappa_ci95": [
+     0.391,
+     0.639
+    ],
+    "collapsed_3way": {
+     "accuracy": 0.75,
+     "kappa": 0.618,
+     "kappa_ci95": [
+      0.481,
+      0.746
+     ]
+    },
+    "invalid": 0,
+    "per_class": {
+     "focus": {
+      "kappa": 0.429,
+      "precision": 0.556,
+      "recall": 0.6,
+      "human_n": 25,
+      "judge_n": 27
+     },
+     "probing": {
+      "kappa": 0.344,
+      "precision": 0.727,
+      "recall": 0.32,
+      "human_n": 25,
+      "judge_n": 11
+     },
+     "telling": {
+      "kappa": 0.568,
+      "precision": 0.579,
+      "recall": 0.88,
+      "human_n": 25,
+      "judge_n": 38
+     },
+     "generic": {
+      "kappa": 0.703,
+      "precision": 0.792,
+      "recall": 0.76,
+      "human_n": 25,
+      "judge_n": 24
+     }
+    }
+   },
+   "usage": {
+    "cost_usd": 0.35977,
+    "calls": 10,
+    "wall_s": 92.2,
+    "model": "claude-sonnet-5-5",
+    "prompt_file": "prompts/judge_v1.txt",
+    "cost_per_1000_turns_usd": 3.598
+   },
+   "gate": []
+  },
+  "v1_haiku_asr_noise": {
+   "what": "input change: same turns as speech-to-text output",
+   "agreement": {
+    "n": 100,
+    "accuracy": 0.62,
+    "kappa": 0.493,
+    "kappa_ci95": [
+     0.368,
+     0.613
+    ],
+    "collapsed_3way": {
+     "accuracy": 0.76,
+     "kappa": 0.631,
+     "kappa_ci95": [
+      0.496,
+      0.756
+     ]
+    },
+    "invalid": 0,
+    "per_class": {
+     "focus": {
+      "kappa": 0.439,
+      "precision": 0.531,
+      "recall": 0.68,
+      "human_n": 25,
+      "judge_n": 32
+     },
+     "probing": {
+      "kappa": 0.138,
+      "precision": 0.5,
+      "recall": 0.16,
+      "human_n": 25,
+      "judge_n": 8
+     },
+     "telling": {
+      "kappa": 0.632,
+      "precision": 0.622,
+      "recall": 0.92,
+      "human_n": 25,
+      "judge_n": 37
+     },
+     "generic": {
+      "kappa": 0.671,
+      "precision": 0.783,
+      "recall": 0.72,
+      "human_n": 25,
+      "judge_n": 23
+     }
+    }
+   },
+   "usage": {
+    "cost_usd": 0.02407,
+    "calls": 10,
+    "wall_s": 133.4,
+    "model": "claude-haiku-5-5",
+    "prompt_file": "prompts/judge_v1.txt",
+    "cost_per_1000_turns_usd": 0.241
+   },
+   "gate": []
+  }
+ },
+ "outcome": {
+  "table": [
+   {
+    "bucket": "no telling turns",
+    "n": 275,
+    "solved_alone_pct": 94.9,
+    "answer_revealed_pct": 1.1,
+    "not_solved_pct": 4.0
+   },
+   {
+    "bucket": "1-25% of tutor turns",
+    "n": 174,
+    "solved_alone_pct": 58.6,
+    "answer_revealed_pct": 26.4,
+    "not_solved_pct": 14.9
+   },
+   {
+    "bucket": "26-50%",
+    "n": 124,
+    "solved_alone_pct": 45.2,
+    "answer_revealed_pct": 33.1,
+    "not_solved_pct": 21.8
+   },
+   {
+    "bucket": "over 50%",
+    "n": 22,
+    "solved_alone_pct": 63.6,
+    "answer_revealed_pct": 18.2,
+    "not_solved_pct": 18.2
+   }
+  ],
+  "dialogues_used": 595,
+  "skipped": 4
+ }
+}

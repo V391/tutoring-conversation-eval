@@ -1,0 +1,81 @@
+{
+ "run": "v1_haiku",
+ "agreement": {
+  "n": 100,
+  "accuracy": 0.59,
+  "kappa": 0.453,
+  "kappa_ci95": [
+   0.328,
+   0.576
+  ],
+  "collapsed_3way": {
+   "accuracy": 0.75,
+   "kappa": 0.611,
+   "kappa_ci95": [
+    0.47,
+    0.743
+   ]
+  },
+  "invalid": 0,
+  "per_class": {
+   "focus": {
+    "kappa": 0.31,
+    "precision": 0.441,
+    "recall": 0.6,
+    "human_n": 25,
+    "judge_n": 34
+   },
+   "probing": {
+    "kappa": 0.186,
+    "precision": 0.556,
+    "recall": 0.2,
+    "human_n": 25,
+    "judge_n": 9
+   },
+   "telling": {
+    "kappa": 0.595,
+    "precision": 0.618,
+    "recall": 0.84,
+    "human_n": 25,
+    "judge_n": 34
+   },
+   "generic": {
+    "kappa": 0.671,
+    "precision": 0.783,
+    "recall": 0.72,
+    "human_n": 25,
+    "judge_n": 23
+   }
+  },
+  "confusion": {
+   "focus": {
+    "focus": 15,
+    "probing": 0,
+    "telling": 9,
+    "generic": 1,
+    "invalid": 0
+   },
+   "probing": {
+    "focus": 16,
+    "probing": 5,
+    "telling": 2,
+    "generic": 2,
+    "invalid": 0
+   },
+   "telling": {
+    "focus": 2,
+    "probing": 0,
+    "telling": 21,
+    "generic": 2,
+    "invalid": 0
+   },
+   "generic": {
+    "focus": 1,
+    "probing": 4,
+    "telling": 2,
+    "generic": 18,
+    "invalid": 0
+   }
+  }
+ }
+}

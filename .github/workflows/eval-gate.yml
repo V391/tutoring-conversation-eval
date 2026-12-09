@@ -1,0 +1,17 @@
+name: eval-gate
+on: [push, pull_request]
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m pytest -q
+      - name: Re-score saved judge replies (no model calls, no key)
+        run: python run.py --replay
+      - name: Gate the judge that ships (fails the build if agreement dropped)
+        run: python -m src.gate v1_haiku

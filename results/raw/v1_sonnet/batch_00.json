@@ -1,0 +1,55 @@
+{
+ "result": "[{\"id\":\"t001\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"We just want to find the percentage of those that might explode for now\"},{\"id\":\"t002\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"How many biscuits did she bake in a day?\"},{\"id\":\"t003\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"No he needs 160 bottles. Number of bottles = Total quarts needed/Quart in 1 bottle = 160/1 = 160 bottles\"},{\"id\":\"t004\",\"move\":\"generic\",\"reveals_answer\":false,\"evidence\":\"correct\"},{\"id\":\"t005\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"Now back to the rest of the question - with this in mind try the math again\"},{\"id\":\"t006\",\"move\":\"generic\",\"reveals_answer\":false,\"evidence\":\"That is right. Do you understand the question now?\"},{\"id\":\"t007\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"Read the offer again carefully... So how much is 2 pounds of taffy?\"},{\"id\":\"t008\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"2/5*80=32 people missed the board meeting... The number of board members who attended the meeting was 80-32=48\"},{\"id\":\"t009\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"is there an easy way to find out how many people wearing vertical stripes are left?\"},{\"id\":\"t010\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"the ingredient costs were already subtracted and don't need to be subtrracted again\"}]",
+ "cost_usd": 0.036886,
+ "duration_ms": 7678,
+ "wall_s": 8.89,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 7873,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 539,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 7873,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 539,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 7873,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 7873
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "ids": [
+  "t001",
+  "t002",
+  "t003",
+  "t004",
+  "t005",
+  "t006",
+  "t007",
+  "t008",
+  "t009",
+  "t010"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}

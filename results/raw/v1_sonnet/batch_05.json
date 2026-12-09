@@ -1,0 +1,55 @@
+{
+ "result": "[{\"id\":\"t051\",\"move\":\"probing\",\"reveals_answer\":false,\"evidence\":\"is that the correct answer?\"},{\"id\":\"t052\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"You have 1 bag after giving 2 away. You have 1 left.\"},{\"id\":\"t053\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"If each trip takes 20 seconds how many seconds will Jimmy need for 42 trips?\"},{\"id\":\"t054\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"didn't he make any for the remaining 18 guests?\"},{\"id\":\"t055\",\"move\":\"probing\",\"reveals_answer\":false,\"evidence\":\"but was the original number of small fish 10 ?\"},{\"id\":\"t056\",\"move\":\"generic\",\"reveals_answer\":false,\"evidence\":\"could you please walk me through your solution?\"},{\"id\":\"t057\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"How many half dozen can she sell from each $50 dozen she buys?\"},{\"id\":\"t058\",\"move\":\"telling\",\"reveals_answer\":true,\"evidence\":\"the simpler method is the only correct way\"},{\"id\":\"t059\",\"move\":\"focus\",\"reveals_answer\":false,\"evidence\":\"do you remember the original question that needed to be answered?\"},{\"id\":\"t060\",\"move\":\"probing\",\"reveals_answer\":false,\"evidence\":\"How did you get there?\"}]",
+ "cost_usd": 0.0317972,
+ "duration_ms": 8269,
+ "wall_s": 9.58,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 6756,
+  "cache_read_input_tokens": 692,
+  "output_tokens": 470,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6756,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 470,
+    "cache_read_input_tokens": 692,
+    "cache_creation_input_tokens": 6756,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 6756
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "ids": [
+  "t051",
+  "t052",
+  "t053",
+  "t054",
+  "t055",
+  "t056",
+  "t057",
+  "t058",
+  "t059",
+  "t060"
+ ],
+ "prompt_file": "prompts/judge_v1.txt"
+}
